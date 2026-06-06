@@ -1,0 +1,63 @@
+{
+  "plans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "price": "$49/mo",
+      "billing": "billed monthly or $470 billed annually",
+      "description": "Great for small teams starting to automate their workflows and explore developer APIs.",
+      "features": [
+        "5 users maximum",
+        "Standard developer API access (1,000 requests/day)",
+        "Email support (24-hour response time)",
+        "Core integrations (Slack, Discord)",
+        "Basic search history up to 30 days"
+      ]
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "price": "$199/mo",
+      "billing": "billed monthly or $1900 billed annually",
+      "description": "Perfect for scale-ups requiring advanced integrations, webhooks, and priority operations.",
+      "features": [
+        "25 users maximum",
+        "Webhooks support (real-time notification triggers)",
+        "Priority developer support (4-hour response time)",
+        "Advanced integrations (GitHub, HubSpot, Salesforce)",
+        "Unlimited search history",
+        "Increased API limit (50,000 requests/day)"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price": "$499/mo",
+      "billing": "billed monthly or $4790 billed annually",
+      "description": "Enterprise-grade performance, strict access controls, custom integrations, and SLA guarantees for scaling operations.",
+      "features": [
+        "Unlimited users",
+        "Single Sign-On (SSO) via SAML, OIDC, Okta, Active Directory",
+        "Detailed audit logs to track admin and user activities",
+        "Service Level Agreement (SLA) with 99.99% uptime guarantee",
+        "Dedicated Account Success Manager",
+        "Fully unlimited API access",
+        "Custom deployment options (Virtual Private Cloud - VPC)"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the Enterprise plan include Single Sign-On (SSO)?",
+      "answer": "Yes, Single Sign-On (SSO) is exclusively included in the Enterprise plan supporting SAML, OIDC, and custom directory integrations."
+    },
+    {
+      "question": "Can I upgrade from Starter to Growth mid-month?",
+      "answer": "Absolutely. Upgrades are pro-rated, meaning you only pay the difference for the remaining days of your billing cycle."
+    },
+    {
+      "question": "What happens if I exceed my Starter API limit?",
+      "answer": "To prevent service interruptions, we provide a 10% soft grace buffer on Starter limits. If usage continuously exceeds this, we will contact you to upgrade."
+    }
+  ]
+}

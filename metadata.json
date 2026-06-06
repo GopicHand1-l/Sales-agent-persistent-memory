@@ -1,0 +1,6 @@
+{
+  "name": "Sales Agent with Persistent Memory",
+  "description": "A full-stack sales assistant agent that uses persistent SQLite memory, calls catalog search and memory recall tools, and auto-evaluates its answers on every turn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
